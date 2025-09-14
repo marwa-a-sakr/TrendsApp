@@ -1,0 +1,16 @@
+.readLessClassName,
+.readMoreClassName{
+    color: #fff;
+    display: block;
+    text-align: center;
+    padding: 5px;
+}
+.readMoreClassName{
+    background-color: blue;
+}
+.readLessClassName{
+    background-color: chocolate;
+}
+.read{
+    color: darkgreen;
+}
